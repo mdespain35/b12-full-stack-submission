@@ -32,8 +32,8 @@ def main():
         "name": "Michael De Spain",
         "email": "mdespain35@gmail.com",
         "resume_link": "https://drive.google.com/file/d/1xfJbAIf9cSF2FjvIZFB9FolyGXnvFC4d/view?usp=sharing",
-        "repository_link": "https://github.com/YOUR_USERNAME/YOUR_REPO",
-        "action_run_link": "https://github.com/YOUR_USERNAME/YOUR_REPO/actions/runs/YOUR_RUN_ID",
+        "repository_link": "https://github.com/mdespain35/b12-full-stack-submission",
+        "action_run_link": "https://github.com/mdespain35/b12-full-stack-submission/actions/runs/21603428706",
     }
 
     body = canonical_json(payload)
